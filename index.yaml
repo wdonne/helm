@@ -3,7 +3,7 @@ entries:
   aws-assume-role:
   - apiVersion: v2
     appVersion: 1.0.8
-    created: "2026-12-18T15:19:53.511031+01:00"
+    created: "2026-12-18T17:07:27.664028+01:00"
     description: The AWS Assume Role Kubernetes operator
     digest: c3e850f5d120e0c6e75024aa4ccbc471e3ad2531439d32fba8bae80f4d888df1
     home: https://github.com/wdonne/aws-assume-role
@@ -24,7 +24,7 @@ entries:
     version: 1.0.10
   - apiVersion: v2
     appVersion: 1.0.7
-    created: "2026-12-18T15:19:53.513899+01:00"
+    created: "2026-12-18T17:07:27.667071+01:00"
     description: The AWS Assume Role Kubernetes operator
     digest: 4b7d0750973a118b1dfe9a8d8634f8813b9edab62821a772ea39cf8bd0f6c734
     home: https://github.com/wdonne/aws-assume-role
@@ -45,7 +45,7 @@ entries:
     version: 1.0.9
   - apiVersion: v2
     appVersion: 1.0.6
-    created: "2026-12-18T15:19:53.513537+01:00"
+    created: "2026-12-18T17:07:27.666755+01:00"
     description: The AWS Assume Role Kubernetes operator
     digest: d6cbfd6f0dfed3ce57edb97ca521c242e408ea1672bc4644859f918484777695
     home: https://github.com/wdonne/aws-assume-role
@@ -66,7 +66,7 @@ entries:
     version: 1.0.8
   - apiVersion: v2
     appVersion: 1.0.5
-    created: "2026-12-18T15:19:53.513134+01:00"
+    created: "2026-12-18T17:07:27.666427+01:00"
     description: The AWS Assume Role Kubernetes operator
     digest: cb386e24ff6376cabb298a0c074d7af835003aea77b3dc9d23157f39dd859a2c
     home: https://github.com/wdonne/aws-assume-role
@@ -87,7 +87,7 @@ entries:
     version: 1.0.7
   - apiVersion: v2
     appVersion: 1.0.4
-    created: "2026-12-18T15:19:53.512772+01:00"
+    created: "2026-12-18T17:07:27.666088+01:00"
     description: The AWS Assume Role Kubernetes operator
     digest: a5ac4b4037fba26519b3780d2a6e25f363a5bde8162272d918eb2b69e55dd508
     home: https://github.com/wdonne/aws-assume-role
@@ -108,7 +108,7 @@ entries:
     version: 1.0.6
   - apiVersion: v2
     appVersion: 1.0.3
-    created: "2026-12-18T15:19:53.512407+01:00"
+    created: "2026-12-18T17:07:27.665771+01:00"
     description: The AWS Assume Role Kubernetes operator
     digest: 95d56b3d242bd736bb6424a330da3f35cfbaf8c51c3ca6db41f58271ee6a2802
     home: https://github.com/wdonne/aws-assume-role
@@ -129,7 +129,7 @@ entries:
     version: 1.0.5
   - apiVersion: v2
     appVersion: 1.0.2
-    created: "2026-12-18T15:19:53.512086+01:00"
+    created: "2026-12-18T17:07:27.665437+01:00"
     description: The AWS Assume Role Kubernetes operator
     digest: c00301826d3b120afabf3e39b0094cc0fa1e86fb6d9a7936fde51ce2f2e1e1a7
     home: https://github.com/wdonne/aws-assume-role
@@ -150,7 +150,7 @@ entries:
     version: 1.0.4
   - apiVersion: v2
     appVersion: 1.0.1
-    created: "2026-12-18T15:19:53.511749+01:00"
+    created: "2026-12-18T17:07:27.665036+01:00"
     description: The AWS Assume Role Kubernetes operator
     digest: 8b6cc6086e0afcddd167c7b759968c36645803232ee34cbf516d51f95ec8926b
     home: https://github.com/wdonne/aws-assume-role
@@ -171,7 +171,7 @@ entries:
     version: 1.0.3
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-18T15:19:53.511399+01:00"
+    created: "2026-12-18T17:07:27.66438+01:00"
     description: The AWS Assume Role Kubernetes operator
     digest: 962a7c3b53bc350f26f68e5ea69eb64d7503eba786c9800551eb7390724171bf
     home: https://github.com/wdonne/aws-assume-role
@@ -192,7 +192,7 @@ entries:
     version: 1.0.2
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-18T15:19:53.510652+01:00"
+    created: "2026-12-18T17:07:27.663711+01:00"
     description: The AWS Assume Role Kubernetes operator
     digest: 2f102d1f7b4ab20dc1a20fa61c2f3695500308d288b4687b522fb1968bbca358
     home: https://github.com/wdonne/aws-assume-role
@@ -213,7 +213,7 @@ entries:
     version: 1.0.1
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-18T15:19:53.510223+01:00"
+    created: "2026-12-18T17:07:27.663353+01:00"
     description: The AWS Assume Role Kubernetes operator
     digest: 38fe74438212ab2edbb85fc1fe48939cc6921dd8b72915cd80abab4c9ce2dacd
     home: https://github.com/wdonne/aws-assume-role
@@ -235,7 +235,7 @@ entries:
   jq-adm-controller:
   - apiVersion: v2
     appVersion: 1.0.4
-    created: "2026-12-18T15:19:53.518732+01:00"
+    created: "2026-12-18T17:07:27.672148+01:00"
     description: The jq admission controller
     digest: 1b4dd5170a1a90b9bd44e9220cfb4454a1d53ac2170bb68da784bcf6b78fe5d6
     home: https://github.com/wdonne/jq-adm-controller
@@ -254,7 +254,7 @@ entries:
     version: 1.1.1
   - apiVersion: v2
     appVersion: 1.0.3
-    created: "2026-12-18T15:19:53.518265+01:00"
+    created: "2026-12-18T17:07:27.671712+01:00"
     description: The jq admission controller
     digest: f702e32ac8a267a6ebbe6b65d7520487263f00659210817be807174410fc693e
     home: https://github.com/wdonne/jq-adm-controller
@@ -273,7 +273,7 @@ entries:
     version: 1.1.0
   - apiVersion: v2
     appVersion: 1.0.3
-    created: "2026-12-18T15:19:53.517784+01:00"
+    created: "2026-12-18T17:07:27.671294+01:00"
     description: The jq admission controller
     digest: 498a91f7805fa29a21612929c069fbdf65a7ebf444b2a6217f4278ba0515507b
     home: https://github.com/wdonne/jq-adm-controller
@@ -292,7 +292,7 @@ entries:
     version: 1.0.6
   - apiVersion: v2
     appVersion: 1.0.3
-    created: "2026-12-18T15:19:53.516814+01:00"
+    created: "2026-12-18T17:07:27.670716+01:00"
     description: The jq admission controller
     digest: 4563a04fceee5415be330e14e68cc38d3474a5e560c725221c8f58be9befb34d
     home: https://github.com/wdonne/jq-adm-controller
@@ -311,7 +311,7 @@ entries:
     version: 1.0.5
   - apiVersion: v2
     appVersion: 1.0.2
-    created: "2026-12-18T15:19:53.516319+01:00"
+    created: "2026-12-18T17:07:27.66981+01:00"
     description: The jq admission controller
     digest: a29c66c37ce3ddf6484e44ff8cb8c70cfdc5f101bcf78c119c4db82824e7356d
     home: https://github.com/wdonne/jq-adm-controller
@@ -330,7 +330,7 @@ entries:
     version: 1.0.4
   - apiVersion: v2
     appVersion: 1.0.1
-    created: "2026-12-18T15:19:53.515763+01:00"
+    created: "2026-12-18T17:07:27.669006+01:00"
     description: The jq admission controller
     digest: 78e9125cf7e901b20b9dbc70365a1ede50d3ddb17ba9fa6adb4b81001ed9326f
     home: https://github.com/wdonne/jq-adm-controller
@@ -349,7 +349,7 @@ entries:
     version: 1.0.3
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-18T15:19:53.515307+01:00"
+    created: "2026-12-18T17:07:27.668543+01:00"
     description: The jq admission controller
     digest: 8f208352f3e17abf59f0c9b13d6ed26b05dbc5ff05d59991a5da965d677a52c6
     home: https://github.com/wdonne/jq-adm-controller
@@ -368,7 +368,7 @@ entries:
     version: 1.0.2
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-18T15:19:53.514867+01:00"
+    created: "2026-12-18T17:07:27.668054+01:00"
     description: The jq admission controller
     digest: 4897171379fdb355e01177b7c640076aa13caa7a6e6c2e17c8ddffd5f101c9bd
     home: https://github.com/wdonne/jq-adm-controller
@@ -387,7 +387,7 @@ entries:
     version: 1.0.1
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-18T15:19:53.514374+01:00"
+    created: "2026-12-18T17:07:27.667561+01:00"
     description: The jq admission controller
     digest: 110d54880482fa455c131361e754e9653ce13126f3f17f48be2de7f0ce47dfd6
     home: https://github.com/wdonne/jq-adm-controller
@@ -406,7 +406,7 @@ entries:
     version: 1.0.0
   json-streams-dev:
   - apiVersion: v2
-    created: "2026-12-18T15:19:53.522715+01:00"
+    created: "2026-12-18T17:07:27.676295+01:00"
     description: A local development environment for JSON Streams
     digest: 1911dcbafccc8a17009e9f20ff6beae27a8bd94532e06c8308df707f8bc2f061
     home: https://github.com/wdonne/json-streams-dev
@@ -424,7 +424,7 @@ entries:
     - json-streams-dev-1.0.8.tgz
     version: 1.0.8
   - apiVersion: v2
-    created: "2026-12-18T15:19:53.522286+01:00"
+    created: "2026-12-18T17:07:27.67585+01:00"
     description: A local development environment for JSON Streams
     digest: 9cef6d039cf8c51126b9d6445081bdd15cff6fc465c5bc2eeb93a43df4e5f09e
     home: https://github.com/wdonne/json-streams-dev
@@ -442,7 +442,7 @@ entries:
     - json-streams-dev-1.0.7.tgz
     version: 1.0.7
   - apiVersion: v2
-    created: "2026-12-18T15:19:53.521833+01:00"
+    created: "2026-12-18T17:07:27.675408+01:00"
     description: A local development environment for JSON Streams
     digest: 3be8e472b4327614904804f3918253c6ea8203156f19bcf01c331300cb02c805
     home: https://github.com/wdonne/json-streams-dev
@@ -460,7 +460,7 @@ entries:
     - json-streams-dev-1.0.6.tgz
     version: 1.0.6
   - apiVersion: v2
-    created: "2026-12-18T15:19:53.521386+01:00"
+    created: "2026-12-18T17:07:27.674961+01:00"
     description: A local development environment for JSON Streams
     digest: 116f1831728986a0a5c01a75fd16ff3d420aafa9c82f0cd528b33155920d2c24
     home: https://github.com/wdonne/json-streams-dev
@@ -478,7 +478,7 @@ entries:
     - json-streams-dev-1.0.5.tgz
     version: 1.0.5
   - apiVersion: v2
-    created: "2026-12-18T15:19:53.520928+01:00"
+    created: "2026-12-18T17:07:27.674509+01:00"
     description: A local development environment for JSON Streams
     digest: ff0d81a26eab1fa15b305df4243b05828b1faefb9104b35096d5cc86767cba0c
     home: https://github.com/wdonne/json-streams-dev
@@ -496,7 +496,7 @@ entries:
     - json-streams-dev-1.0.4.tgz
     version: 1.0.4
   - apiVersion: v2
-    created: "2026-12-18T15:19:53.520512+01:00"
+    created: "2026-12-18T17:07:27.674055+01:00"
     description: A local development environment for JSON Streams
     digest: 5c9068849ecef97e79bd40d6cfe43edec0dca309a7c4b99a79ba66b820fbec66
     home: https://github.com/wdonne/json-streams-dev
@@ -514,7 +514,7 @@ entries:
     - json-streams-dev-1.0.3.tgz
     version: 1.0.3
   - apiVersion: v2
-    created: "2026-12-18T15:19:53.520068+01:00"
+    created: "2026-12-18T17:07:27.673615+01:00"
     description: A local development environment for JSON Streams
     digest: 9f9455452ad318e752f36ca416decb31629fc7ae3b4e538b5c3e9f94bd07faf0
     home: https://github.com/wdonne/json-streams-dev
@@ -532,7 +532,7 @@ entries:
     - json-streams-dev-1.0.2.tgz
     version: 1.0.2
   - apiVersion: v2
-    created: "2026-12-18T15:19:53.519626+01:00"
+    created: "2026-12-18T17:07:27.673165+01:00"
     description: A local development environment for JSON Streams
     digest: 21455c80e6626502a18cb55edfb14b35e084ad41a87b0a1aff83684b148baf78
     home: https://github.com/wdonne/json-streams-dev
@@ -550,7 +550,7 @@ entries:
     - json-streams-dev-1.0.1.tgz
     version: 1.0.1
   - apiVersion: v2
-    created: "2026-12-18T15:19:53.519203+01:00"
+    created: "2026-12-18T17:07:27.672671+01:00"
     description: A local development environment for JSON Streams
     digest: c016ea0e071c10f024bd73716ccbd97781182bd87b6725b7bf8290124169e31e
     home: https://github.com/wdonne/json-streams-dev
@@ -570,7 +570,7 @@ entries:
   json-streams-flat:
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-18T15:19:53.52352+01:00"
+    created: "2026-12-18T17:07:27.676952+01:00"
     description: The flat API for JSON Streams
     digest: 0781816017830a29a7f1efda8d2d887c825b6a147e93ee4eecc8a592325b3bbb
     home: https://github.com/wdonne/json-streams-flat
@@ -590,7 +590,7 @@ entries:
     version: 1.0.1
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-18T15:19:53.523022+01:00"
+    created: "2026-12-18T17:07:27.676624+01:00"
     description: The flat API for JSON Streams
     digest: 47acb6ac8ea7c7c16b71d8683b1b95dd5cc0945f2ad215fb5a06c65215187908
     home: https://github.com/wdonne/json-streams-flat
@@ -610,8 +610,28 @@ entries:
     version: 1.0.0
   kafka-topics:
   - apiVersion: v2
+    appVersion: 1.0.3
+    created: "2026-12-18T17:07:27.67911+01:00"
+    description: The Kafka Topics Operator
+    digest: ba4642da2a0e344d8e55c95cfbdd31ae61120eab4c7fc39695c0cf9b83b8f651
+    home: https://github.com/wdonne/kafka-topics
+    keywords:
+    - kafka
+    - topics
+    - operator
+    maintainers:
+    - email: werner.donne@pincette.net
+      name: Werner Donné
+      url: https://github.com/wdonne
+    name: kafka-topics
+    sources:
+    - https://github.com/wdonne/kafka-topics
+    urls:
+    - kafka-topics-1.0.3.tgz
+    version: 1.0.3
+  - apiVersion: v2
     appVersion: 1.0.2
-    created: "2026-12-18T15:19:53.525232+01:00"
+    created: "2026-12-18T17:07:27.678008+01:00"
     description: The Kafka Topics Operator
     digest: 4028ad47b2c64dc1751b803ab2e674021d8b902f73d6957011d04ebff7b51fe3
     home: https://github.com/wdonne/kafka-topics
@@ -631,7 +651,7 @@ entries:
     version: 1.0.2
   - apiVersion: v2
     appVersion: 1.0.1
-    created: "2026-12-18T15:19:53.524582+01:00"
+    created: "2026-12-18T17:07:27.677649+01:00"
     description: The Kafka Topics Operator
     digest: 75f2309a6e032f181f4930ee9e0f48c13360cc6cec9c2996ae1004e012732ebe
     home: https://github.com/wdonne/kafka-topics
@@ -651,7 +671,7 @@ entries:
     version: 1.0.1
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-18T15:19:53.524082+01:00"
+    created: "2026-12-18T17:07:27.677307+01:00"
     description: The Kafka Topics Operator
     digest: cf89a93954c4409b52666542cb69879806654bd6729b9813d56414248f9bd4d1
     home: https://github.com/wdonne/kafka-topics
@@ -672,7 +692,7 @@ entries:
   mongo-collections:
   - apiVersion: v2
     appVersion: 1.0.6
-    created: "2026-12-18T15:19:53.529775+01:00"
+    created: "2026-12-18T17:07:27.683348+01:00"
     description: The MongoDB Collections Operator
     digest: f7663b9789765fb02026e24db2f5f05936dfabf3932e4ada58fd74b3d44d0742
     home: https://github.com/wdonne/mongo-collections
@@ -691,7 +711,7 @@ entries:
     version: 1.0.9
   - apiVersion: v2
     appVersion: 1.0.5
-    created: "2026-12-18T15:19:53.529347+01:00"
+    created: "2026-12-18T17:07:27.682982+01:00"
     description: The MongoDB Collections Operator
     digest: 3b65e1699556dad002c5d762167fbb9afa85f828fc7aaeafe77c01af48a91991
     home: https://github.com/wdonne/mongo-collections
@@ -710,7 +730,7 @@ entries:
     version: 1.0.8
   - apiVersion: v2
     appVersion: 1.0.4
-    created: "2026-12-18T15:19:53.528859+01:00"
+    created: "2026-12-18T17:07:27.682593+01:00"
     description: The MongoDB Collections Operator
     digest: 8c8a1a610857fb57d3eab126db263a29fb18a137c926f8676c977390777cef3d
     home: https://github.com/wdonne/mongo-collections
@@ -729,7 +749,7 @@ entries:
     version: 1.0.7
   - apiVersion: v2
     appVersion: 1.0.3
-    created: "2026-12-18T15:19:53.528367+01:00"
+    created: "2026-12-18T17:07:27.682223+01:00"
     description: The MongoDB Collections Operator
     digest: d09fab74680832ef910cc51651faf6e0d58aa7c3423e14da7ecf808215835f5d
     home: https://github.com/wdonne/mongo-collections
@@ -748,7 +768,7 @@ entries:
     version: 1.0.6
   - apiVersion: v2
     appVersion: 1.0.3
-    created: "2026-12-18T15:19:53.527974+01:00"
+    created: "2026-12-18T17:07:27.681856+01:00"
     description: The MongoDB Collections Operator
     digest: 8c7852d00aee6cd1fb81a7ea27e92874781d78fdab10a39dcb9ee306ca544422
     home: https://github.com/wdonne/mongo-collections
@@ -767,7 +787,7 @@ entries:
     version: 1.0.5
   - apiVersion: v2
     appVersion: 1.0.2
-    created: "2026-12-18T15:19:53.527572+01:00"
+    created: "2026-12-18T17:07:27.681468+01:00"
     description: The MongoDB Collections Operator
     digest: 1f25f81739d6071e4ea8a65c0fad5eb461dacced8561c4ae32e0a40123362785
     home: https://github.com/wdonne/mongo-collections
@@ -786,7 +806,7 @@ entries:
     version: 1.0.4
   - apiVersion: v2
     appVersion: 1.0.1
-    created: "2026-12-18T15:19:53.527166+01:00"
+    created: "2026-12-18T17:07:27.681042+01:00"
     description: The MongoDB Collections Operator
     digest: 78182b6efb36c9c2a2457280f8dbc08a20fb9a872798f5f22546d834d27b1d38
     home: https://github.com/wdonne/mongo-collections
@@ -805,7 +825,7 @@ entries:
     version: 1.0.3
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-18T15:19:53.526778+01:00"
+    created: "2026-12-18T17:07:27.680651+01:00"
     description: The MongoDB Collections Operator
     digest: ef4967cb7c78791587204f53572a548d007f89882441fe5efbb3c7e10947fcb7
     home: https://github.com/wdonne/mongo-collections
@@ -824,7 +844,7 @@ entries:
     version: 1.0.2
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-18T15:19:53.526374+01:00"
+    created: "2026-12-18T17:07:27.680274+01:00"
     description: The MongoDB Collections Operator
     digest: 842b7963046c499d0a1f74a449f5f140fea34bc53908999163664d2f5382e344
     home: https://github.com/wdonne/mongo-collections
@@ -843,7 +863,7 @@ entries:
     version: 1.0.1
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-18T15:19:53.525944+01:00"
+    created: "2026-12-18T17:07:27.679502+01:00"
     description: The MongoDB Collections Operator
     digest: ed6f7ac65c158ceb276b7e2ba95666d8deb42c5951137bfe100d2a270d179f6d
     home: https://github.com/wdonne/mongo-collections
@@ -863,7 +883,7 @@ entries:
   mongo-jwt-claims:
   - apiVersion: v2
     appVersion: 1.1.1
-    created: "2026-12-18T15:19:53.532021+01:00"
+    created: "2026-12-18T17:07:27.685417+01:00"
     description: The Mongo JWT Claims service
     digest: 137d0bf2a86320fd7ee7edbc7102e3fc2eec02c94d460adfe84f8b0d1fb3ecd0
     home: https://github.com/wdonne/mongo-jwt-claims
@@ -883,7 +903,7 @@ entries:
     version: 1.2.1
   - apiVersion: v2
     appVersion: 1.1.1
-    created: "2026-12-18T15:19:53.531535+01:00"
+    created: "2026-12-18T17:07:27.685084+01:00"
     description: The Mongo JWT Claims service
     digest: c5d13ce2192d1b064c963d7f78a13a6414c48c8d960ff6654a7fdfe086680fa3
     home: https://github.com/wdonne/mongo-jwt-claims
@@ -903,7 +923,7 @@ entries:
     version: 1.2.0
   - apiVersion: v2
     appVersion: 1.1.0
-    created: "2026-12-18T15:19:53.53117+01:00"
+    created: "2026-12-18T17:07:27.684738+01:00"
     description: The Mongo JWT Claims service
     digest: 585ae3a78d172966b804adffb2befedb292b3e49f481055ba26110e09d3d79aa
     home: https://github.com/wdonne/mongo-jwt-claims
@@ -923,7 +943,7 @@ entries:
     version: 1.1.0
   - apiVersion: v2
     appVersion: 1.0.1
-    created: "2026-12-18T15:19:53.530827+01:00"
+    created: "2026-12-18T17:07:27.684399+01:00"
     description: The Mongo JWT Claims service
     digest: ec20f91eb8652e36bdbfcdaff75aa28167a10ccaa5d375ec74447acfd5099d5c
     home: https://github.com/wdonne/mongo-jwt-claims
@@ -943,7 +963,7 @@ entries:
     version: 1.0.2
   - apiVersion: v2
     appVersion: 1.0.1
-    created: "2026-12-18T15:19:53.530485+01:00"
+    created: "2026-12-18T17:07:27.684008+01:00"
     description: The Mongo JWT Claims service
     digest: 1d4bc0a16a87fc263702a14b53061958115cd88749b66780cb1ba9ccca63048b
     home: https://github.com/wdonne/mongo-jwt-claims
@@ -963,7 +983,7 @@ entries:
     version: 1.0.1
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-18T15:19:53.530133+01:00"
+    created: "2026-12-18T17:07:27.68368+01:00"
     description: The Mongo JWT Claims service
     digest: 845860f41d3428c06a242532b318412cc6aa37ac46d42a68f70176455120ac6d
     home: https://github.com/wdonne/mongo-jwt-claims
@@ -984,7 +1004,7 @@ entries:
   pincette-kafka-topics:
   - apiVersion: v2
     appVersion: 1.1.1
-    created: "2026-12-18T15:19:53.533238+01:00"
+    created: "2026-12-18T17:07:27.68707+01:00"
     description: The Kafka Topics Operator
     digest: e7171262a52c2b72ea3b4a1b81069ba17772dd7ace853a6c19416384774b1173
     home: https://github.com/wdonne/pincette-kafka-topics
@@ -1003,7 +1023,7 @@ entries:
     version: 1.1.6
   - apiVersion: v2
     appVersion: 1.1.1
-    created: "2026-12-18T15:19:53.532361+01:00"
+    created: "2026-12-18T17:07:27.685791+01:00"
     description: The Kafka Topics Operator
     digest: 0dec52604e9ac20a0adf41cb1411d868a2c639f7a14f20a79dc270629e596fb6
     home: https://github.com/wdonne/pincette-kafka-topics
@@ -1023,7 +1043,7 @@ entries:
   rotate-keys:
   - apiVersion: v2
     appVersion: 1.0.2
-    created: "2026-12-18T15:19:53.534405+01:00"
+    created: "2026-12-18T17:07:27.688167+01:00"
     description: The rotate keys Kubernetes operator
     digest: df8c9c6e994df910ecf845f8c87e2173bbb793dc6626693ec92c9a3d63e9bc2c
     home: https://github.com/wdonne/rotate-keys
@@ -1042,7 +1062,7 @@ entries:
     version: 1.0.2
   - apiVersion: v2
     appVersion: 1.0.1
-    created: "2026-12-18T15:19:53.534066+01:00"
+    created: "2026-12-18T17:07:27.687826+01:00"
     description: The rotate keys Kubernetes operator
     digest: d9780c96cf7e5a1af4c429845d0f0e8f84d2e0a535512e6b1bc2c4bb61f71807
     home: https://github.com/wdonne/rotate-keys
@@ -1061,7 +1081,7 @@ entries:
     version: 1.0.1
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-18T15:19:53.533747+01:00"
+    created: "2026-12-18T17:07:27.687498+01:00"
     description: The rotate keys Kubernetes operator
     digest: ac298528b9c5de7a8d6a8159fda951f89a11c44890f17272128d5656dd05fc80
     home: https://github.com/wdonne/rotate-keys
@@ -1078,4 +1098,4 @@ entries:
     urls:
     - rotate-keys-1.0.0.tgz
     version: 1.0.0
-generated: "2026-12-18T15:19:53.509236+01:00"
+generated: "2026-12-18T17:07:27.662841+01:00"
